@@ -1,0 +1,35 @@
+
+# Dependencies
+node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Build output
+dist/
+build/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# TypeScript
+*.tsbuildinfo
+
+# Prisma
+# Keep schema.prisma and migrations tracked
+# Ignore generated Prisma client only if it is stored here
+
+/src/generated/prisma
+
+.claude/
+.windsurf/
+.agents/
+
+
+/src/generated/prisma
+
+/generated/prisma
